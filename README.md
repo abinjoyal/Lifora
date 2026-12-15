@@ -89,20 +89,6 @@ lib/
 
 ---
 
-## Theme and Design System
-
-Lifora adheres to a signature warm aesthetic:
-
-- **Primary Orange**: `#F47B45`
-- **Dark Orange**: `#B94E2D`
-- **Peach Container**: `#FFE2CC`
-- **Warm Background**: `#FFF8F1`
-- **Main Text**: `#38251F`
-- **Secondary Text**: `#806A60`
-- **Typography**: Inter
-
----
-
 ## Getting Started
 
 ### Prerequisites
