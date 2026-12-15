@@ -7,6 +7,11 @@ abstract class OnboardingRepository {
   /// Checks whether user has already completed onboarding.
   Future<bool> isOnboardingCompleted();
 
-  /// Marks onboarding as completed and persists the preference.
+  /// Marks onboarding as completed.
   Future<void> completeOnboarding();
 }
+
+
+
+
+
