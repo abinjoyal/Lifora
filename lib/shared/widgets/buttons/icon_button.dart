@@ -64,6 +64,7 @@ class AppIconButton extends StatelessWidget {
       return Tooltip(message: tooltip!, child: button);
     }
 
+
     return button;
   }
 }

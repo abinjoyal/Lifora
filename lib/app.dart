@@ -22,7 +22,7 @@ class LiforaApp extends ConsumerWidget {
       routerConfig: router,
       builder: (context, child) {
         return MediaQuery(
-          // Ensure consistent text scaling and responsive layout boundaries
+         
           data: MediaQuery.of(context).copyWith(
             textScaler: MediaQuery.of(
               context,
